@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/ownership/ownership-table.md",
+                "file": "docs/two/services/gamesoc/pelican.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ownership-table"
+              "title": "pelican"
             }
           }
         ],
@@ -232,12 +232,17 @@
   },
   "active": "092265f9f5999de2",
   "lastOpenFiles": [
+    "docs/two/services/gamesoc/minecraft.md",
+    "docs/two/services/gamesoc/gmail-bot.md",
+    "docs/two/containers/zabbix-ct.md",
+    "docs/shared-responsibility.md",
+    "docs/index.md",
+    "docs/docs-vision.md",
+    "docs/contact.md",
     "docs/ownership/index.md",
+    "docs/ownership/ownership-table.md",
     "docs/procedures/vaultwarden/connecting-to-vaultwarden.md",
     "docs/procedures/vaultwarden/adding-users-to-vaultwarden.md",
-    "docs/ownership/ownership-table.md",
-    "docs/shared-responsibility.md",
-    "docs/two/containers/zabbix-ct.md",
     "docs/two/services/cs++/Untitled.md",
     "docs/two/services/cs++/nginx.md",
     "docs/two/services/cs++/plume.md",
@@ -245,8 +250,6 @@
     "docs/procedures/joining-committee.md",
     "docs/three/zabbix.md",
     "docs/three/index.md",
-    "docs/two/services/gamesoc/minecraft.md",
-    "docs/two/services/gamesoc/gmail-bot.md",
     "docs/two/vms/golem.md",
     "docs/two/vms/launchpad-mcquack.md",
     "docs/two/vms/louie.md",
@@ -256,9 +259,6 @@
     "docs/two/services/gamesoc/pelican.md",
     "docs/zero/server-specs.md",
     "docs/zero/what-is-a-router.md",
-    "docs/zero/index.md",
-    "docs/zero/networking/fiveguys.md",
-    "docs/zero/networking/bunsen.md",
     "docs/procedures/websites",
     "docs/hosting",
     "Untitled",

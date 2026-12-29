@@ -1,7 +1,7 @@
 ---
 title: Minecraft Server
 created: 2025-10-16T15:16:59
-modified: 2025-10-24T19:44:34
+modified: 2026-12-29T13:51:23
 tags:
   - two
   - gamesoc
@@ -10,35 +10,12 @@ tags:
 
 # **Minecraft Server**
 
-[**REPO**](https://github.com/itzg/docker-minecraft-server)
+[**REPO**](https://github.com/pelican/panel)
 
-This is a server at mc.gamesoc.ie
+The Game Society's Minecraft server is managed through the CSPP-hosted [Pelican Panel](https://github.com/pelican/panel). This gives the society control over the administration of its game servers without needing to manage them through the server host directly.
 
-The server is also joinable through bedrock clients using port 19132
-
-The map is hosted at [map.gamesoc.ie](https://map.gamesoc.ie)
-
-**Plugins** - These files are hosted locally at [files.int.cspp](../cs++/zipline.md). They are downloaded through the docker compose at a static link. You only need to update the hosted files url, when updating. Adding/removing plugins requires an edit of the docker-compose
-
-- Bluemap
-- CoreProtect
-- DiscordSRV
-- EssentialsX
-- EssentialsXChat
-- EssentialsXProtect
-- EssentialsXSpawn
-- Floodgate
-- Geyser
-- LibertyBans
-- LuckPerms
-- MiniMOTD
-- ProtocolLib
-- Tectonic
-- ToolStats
-- Vault
-- ViaBackwards
-- ViaVersion
-- WorldEdit
-- Worldguard
+- Minecraft server: `mc.gamesoc.ie`
+- Bedrock clients can connect on port `19132`.
+- Live map: [map.gamesoc.ie](https://map.gamesoc.ie)
 
 Hosted on [Dewey](../../vms/dewey.md)
